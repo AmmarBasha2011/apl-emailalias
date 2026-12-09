@@ -1,20 +1,20 @@
 {
-  "name": "emailalias",
-  "package": "emailalias",
-  "version": "1.0.0",
-  "title": "مكتبة emailalias — مكتبة emailalias للغة APL للغة APL",
-  "description": "مكتبة emailalias للغة APL. كلمات عربية للغة APL تلف حزمة emailalias.",
-  "entry": "emailalias_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "emailalias"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "emailalias"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-emailalias"
+ "name": "emailalias",
+ "package": "emailalias",
+ "version": "1.0.0",
+ "title": "مكتبة emailalias للغة APL",
+ "description": "مكتبة emailalias للغة APL. كلمات عربية للغة APL تلف حزمة emailalias.",
+ "entry": "emailalias_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "emailalias"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "emailalias"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-emailalias"
 }
