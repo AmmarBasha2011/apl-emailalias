@@ -3,7 +3,7 @@
  "package": "emailalias",
  "version": "1.0.0",
  "title": "مكتبة emailalias للغة APL",
- "description": "مكتبة emailalias للغة APL. كلمات عربية للغة APL تلف حزمة emailalias.",
+ "description": "إدارة العناوين البديلة للبريد بأسماء عربية: إضافة النطاقات وبادئاتها.",
  "entry": "emailalias_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
